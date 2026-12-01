@@ -4,6 +4,20 @@ What to change in a host application when upgrading rustango-cms. Find
 your symptom below; each entry names the change and the fix. The full list
 is in [CHANGELOG.md](CHANGELOG.md).
 
+## Unreleased
+
+### rustango 0.71
+
+rustango 0.71.0 is not on crates.io. Depend on it from GitHub, the same
+way for every rustango crate you use:
+
+```toml
+rustango = { git = "https://github.com/ujeenet/rustango", tag = "v0.71.0", default-features = false, features = [...] }
+```
+
+Then follow rustango's own 0.71.0 UPGRADING notes. The CMS stays on
+migrations engine v1.
+
 ## 0.5.0
 
 ### rustango 0.69

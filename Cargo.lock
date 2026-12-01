@@ -3470,9 +3470,8 @@ dependencies = [
 
 [[package]]
 name = "rustango"
-version = "0.69.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5414fc9fc472e11e77859d067a4d05da0406dc4bdb56ea2462b83fc96af4a315"
+version = "0.71.0"
+source = "git+https://github.com/ujeenet/rustango?tag=v0.71.0#390f4dcccd081b4b8e46f497242f5b81ffb1968c"
 dependencies = [
  "argon2",
  "async-stream",
@@ -3522,6 +3521,7 @@ dependencies = [
  "tracing",
  "tracing-appender",
  "tracing-subscriber",
+ "tungstenite",
  "unicode-normalization",
  "uuid",
 ]
@@ -3571,9 +3571,8 @@ dependencies = [
 
 [[package]]
 name = "rustango-macros"
-version = "0.69.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4df1d33ef6bfbce8c4f02c302ee05a9972da90ae08fab21d4534e3048db6e711"
+version = "0.71.0"
+source = "git+https://github.com/ujeenet/rustango?tag=v0.71.0#390f4dcccd081b4b8e46f497242f5b81ffb1968c"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
@@ -5070,7 +5069,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.48.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]

@@ -88,7 +88,8 @@ search_elasticsearch = ["rustango/http-client"]
 storage_s3 = ["rustango/storage-s3"]
 
 [dependencies]
-rustango = { version = "0.69", default-features = false, features = [
+# 0.71.0 is on GitHub only, not on crates.io.
+rustango = { version = "0.71", git = "https://github.com/ujeenet/rustango", tag = "v0.71.0", default-features = false, features = [
     "admin", "admin-sso", "auth_flows", "cache", "cache-page", "config", "email", "forms", "jobs", "manage", "passwords", "runtime", "signals", "signed_url", "storage", "tenancy", "template_views", "websocket", "mcp", "http-client",
 ] }
 # In-tree proc-macro crate for `#[derive(PageType)]` — re-exported
