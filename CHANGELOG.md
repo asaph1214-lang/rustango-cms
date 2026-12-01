@@ -8,6 +8,15 @@ Issue numbers such as `#258` in entries written before the public release
 refer to the project's earlier, private tracker, not to issues in this
 repository.
 
+## Unreleased
+
+### Changed
+
+- **Breaking:** requires `rustango` 0.71.0, which is on GitHub only, not
+  on crates.io. See UPGRADING.
+- A snapshot-only migration records the framework's new `ContentType`
+  index. It runs nothing.
+
 ## 0.5.0 — 2026-11-24
 
 Rustango 0.69, member email confirmation and password reset, a reliable
